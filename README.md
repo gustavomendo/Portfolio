@@ -56,32 +56,32 @@ próprias fora do sistema.
 
 ## Secções
 
-`#hero` · `#sobre` · `#skills` · `#projetos` · `#experiencia` · `#contacto`
+`#hero` · `#sobre` · `#areas` · `#projetos` · `#experiencia` · `#formacao` · `#contacto`
 
 ## Como editar o conteúdo
 
 | Para alterar | Onde |
 |---|---|
-| Projetos | `index.html`, blocos `.project-card` — duplicar um bloco, atualizar `.project-number`, nome, descrição, tags e links |
+| Projetos | `index.html`, blocos `<article class="project-row">` — duplicar um bloco, atualizar `.project-number`, nome, descrição, tags e links |
 | Destaque de uma tag | classe `tag accent` em vez de `tag` |
-| Skills e percentagens | `index.html`, atributos `data-w` (largura da barra) e `data-pct` (número), com o mesmo valor |
-| Experiência | `index.html`, blocos `.timeline-item` — a entrada mais recente fica em primeiro; o dot com acento é aplicado automaticamente ao primeiro item |
-| Números do hero | atributos `data-count` e `data-suffix` nos `.stat-num` |
-| Faixa de tecnologias | array `STACK` no topo do `main.js` |
+| Áreas de interesse/competências | `index.html`, blocos `.area-row` — cada um tem um estado (`status-prática`, `status-formacao` ou `status-aprender`), sem percentagens inventadas |
+| Experiência profissional | `index.html`, secção `#experiencia`, blocos `.timeline-item` — a entrada mais recente fica em primeiro |
+| Formação académica | `index.html`, secção `#formacao`, mesma estrutura de `.timeline-item` |
+| Contacto | `index.html`, secção `#contacto` — apenas email, LinkedIn e GitHub; não há formulário |
 
 ## Acessibilidade e desempenho
 
 - `prefers-reduced-motion` desliga animações e transições para quem o tenha ativo.
-- Foco visível em todos os elementos interativos (`:focus-visible`).
+- Sem JavaScript, todo o conteúdo `.reveal` fica visível por omissão (a classe `.js`, adicionada por um script inline no `<head>`, é que ativa o efeito de revelação).
+- Foco visível em todos os elementos interativos (`:focus-visible`) e link de salto para o conteúdo (`.skip-link`).
 - O menu mobile usa `aria-expanded` e fecha com `Escape`.
 - Zero dependências de terceiros a carregar, além dos ficheiros de fonte.
 
-## Formulário de contacto
+## Contacto
 
-O formulário valida os campos e mostra confirmação, mas **não envia a mensagem** — não existe
-backend. Para o tornar funcional, ligar o `submit` em `main.js` a um serviço de formulários
-(Formspree, Netlify Forms) ou a um endpoint próprio. Entretanto, o email e o LinkedIn ao lado
-são os canais que funcionam.
+Não existe formulário de contacto — propositadamente, para não mostrar uma confirmação falsa
+sem backend a enviar nada. Os canais reais são o email, o LinkedIn e o GitHub, listados na
+secção `#contacto`.
 
 ## Deploy
 

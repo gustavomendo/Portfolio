@@ -1,12 +1,22 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
+  <script>document.documentElement.classList.add('js');</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gustavo Mendo — Full Stack Developer</title>
-  <meta name="description" content="Gustavo Mendo — Full Stack Developer. .NET, Blazor e SQL Server." />
+  <title>Gustavo Mendo — Full Stack .NET Developer | Software, Redes &amp; Cibersegurança</title>
+  <meta name="description" content="Gustavo Mendo, Full Stack Developer em C# e .NET. Formação em Redes e Sistemas Informáticos, a seguir para Engenharia de Redes e Segurança Informática. Projetos, experiência e interesse em IA, infraestrutura e DevOps." />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0c0d10" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://gustavomendo.github.io/Portfolio/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Gustavo Mendo — Full Stack .NET Developer | Software, Redes & Cibersegurança" />
+  <meta property="og:description" content="Full Stack Developer em C# e .NET, com base em Redes e Sistemas Informáticos e interesse em IA, infraestrutura e cibersegurança. Projetos reais e experiência profissional." />
+  <meta property="og:url" content="https://gustavomendo.github.io/Portfolio/" />
+  <meta name="twitter:card" content="summary" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -14,84 +24,89 @@
 </head>
 <body>
 
+  <a href="#conteudo" class="skip-link">Saltar para o conteúdo</a>
+
   <!-- Progresso de leitura -->
   <div id="progress"></div>
-
-  <!-- Toast -->
-  <div id="toast">Mensagem enviada</div>
 
   <!-- Menu Mobile -->
   <div class="mobile-menu" id="mobileMenu">
     <a href="#sobre">Sobre</a>
-    <a href="#skills">Skills</a>
+    <a href="#areas">Áreas</a>
     <a href="#projetos">Projetos</a>
     <a href="#experiencia">Experiência</a>
+    <a href="#formacao">Formação</a>
     <a href="#contacto">Contacto</a>
   </div>
 
   <!-- Nav -->
   <nav id="navbar">
-    <a href="#hero" class="nav-logo">G<span>.</span>Mendo</a>
+    <a href="#hero" class="nav-logo">Gustavo<span></span>Mendo</a>
     <div class="nav-links">
       <a href="#sobre">Sobre</a>
-      <a href="#skills">Skills</a>
+      <a href="#areas">Áreas</a>
       <a href="#projetos">Projetos</a>
       <a href="#experiencia">Experiência</a>
+      <a href="#formacao">Formação</a>
       <a href="#contacto">Contacto</a>
     </div>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
+  <main id="conteudo">
+
   <!-- ─── HERO ─────────────────────────────────────────────────────── -->
-  <section id="hero">
+  <section id="hero" aria-label="Introdução">
     <div class="hero-content">
-      <p class="hero-index reveal">Introdução</p>
+      <a href="#projetos" class="hero-badge reveal">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        A construir o Mini CRM em público — 17 fases
+      </a>
+      <p class="hero-index reveal reveal-delay-1">Introdução</p>
       <h1 class="hero-name">
         <span class="first reveal reveal-delay-1">Gustavo</span>
         <span class="last reveal reveal-delay-2">Mendo</span>
       </h1>
-      <p class="hero-role reveal reveal-delay-3">Full Stack Developer &middot; .NET &amp; Blazor</p>
+      <p class="hero-role reveal reveal-delay-3">Full Stack Developer &middot; .NET</p>
       <p class="hero-tagline reveal reveal-delay-4">
-        Construo aplicações <strong>do servidor à interface</strong>.<br/>
-        Foco em .NET, Blazor e soluções que escalam.
+        Construo aplicações <strong>do servidor à interface</strong> e estou a alargar essa base
+        a redes, infraestrutura e segurança informática — a tecnologia como um todo, não só o código.
+      </p>
+      <p class="hero-approach reveal reveal-delay-4">
+        “Nenhuma tecnologia entra antes de a anterior funcionar de ponta a ponta.”
       </p>
       <div class="hero-cta reveal reveal-delay-5">
         <a href="#projetos" class="btn btn-primary"><span>Ver Projetos</span><span class="btn-arrow">→</span></a>
         <a href="#contacto" class="btn btn-outline"><span>Contactar</span></a>
+        <div class="hero-social">
+          <a href="https://github.com/gustavomendo" target="_blank" rel="noopener" aria-label="GitHub de Gustavo Mendo" class="hero-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/gustavomendo" target="_blank" rel="noopener" aria-label="LinkedIn de Gustavo Mendo" class="hero-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
       </div>
     </div>
 
     <div class="hero-visual">
-      <div class="hero-card glow-card reveal reveal-delay-2">
-        <div class="hero-card-dot"></div>
-        <div class="hero-card-label">Estado atual</div>
-        <div class="hero-card-value">FullStack Developer</div>
-        <div class="hero-card-sub">.NET e SQL Server</div>
-      </div>
-      <div class="hero-card glow-card reveal reveal-delay-3">
-        <div class="hero-card-label">Stack principal</div>
-        <div class="hero-card-value">C# · .NET · Blazor</div>
-        <div class="hero-card-sub">ASP.NET Core · SQL Server · Azure</div>
-      </div>
-      <div class="hero-card glow-card reveal reveal-delay-4">
-        <div class="hero-card-label">Formação</div>
-        <div class="hero-card-value">CTeSP Redes &amp; Sistemas Informáticos</div>
-        <div class="hero-card-sub">→ Licenciatura Eng. Redes e Sistemas Informáticos (pós-laboral)</div>
-      </div>
-      <div class="hero-stats reveal reveal-delay-5">
-        <div class="stat">
-          <div class="stat-num" data-count="20">0</div>
-          <div class="stat-label">Anos</div>
+      <div class="hero-panel reveal reveal-delay-2">
+        <div class="hero-panel-row">
+          <div class="hero-panel-label">Situação atual</div>
+          <div class="hero-panel-value">Full Stack Developer</div>
+          <div class="hero-panel-sub">.NET e SQL Server — Megastock Informática</div>
         </div>
-        <div class="stat">
-          <div class="stat-num" data-count="3" data-suffix="+">0</div>
-          <div class="stat-label">Projetos</div>
+        <div class="hero-panel-row">
+          <div class="hero-panel-label">Stack principal</div>
+          <div class="hero-panel-value">C# · .NET · Blazor</div>
+          <div class="hero-panel-sub">ASP.NET Core · SQL Server · Azure</div>
         </div>
-        <div class="stat">
-          <div class="stat-num">PT</div>
-          <div class="stat-label">Portugal</div>
+        <div class="hero-panel-row">
+          <div class="hero-panel-label">Formação</div>
+          <div class="hero-panel-value">CTeSP Redes &amp; Sistemas Informáticos</div>
+          <div class="hero-panel-sub">→ Eng. Redes e Segurança Informática — em curso</div>
         </div>
       </div>
     </div>
@@ -99,10 +114,6 @@
     <div class="hero-scroll">
       <span>Scroll</span>
       <div class="scroll-line"></div>
-    </div>
-
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track" id="marqueeTrack"></div>
     </div>
   </section>
 
@@ -112,43 +123,47 @@
       <div class="sobre-grid">
         <div class="sobre-text">
           <p class="label reveal">Sobre mim</p>
-          <h2 class="section-title reveal reveal-delay-1">Engenheiro por<br/><em>vocação</em></h2>
+          <h2 class="section-title reveal reveal-delay-1">Curioso por<br/><em>natureza</em></h2>
           <p class="reveal reveal-delay-2">
-            Tenho 20 anos e sou natural de Portugal. Concluí o <strong>CTeSP em Redes e Sistemas Informáticos</strong>,
-            com foco em desenvolvimento de software — especificamente no ecossistema <strong>.NET e Blazor</strong>.
+            Tenho 20 anos e sou natural de Portugal. Concluí o <strong>CTeSP em Redes e Sistemas Informáticos</strong>
+            (nível 5), com uma base sólida em desenvolvimento de software no ecossistema <strong>.NET e Blazor</strong>.
           </p>
           <p class="reveal reveal-delay-3">
             Durante o meu percurso académico e pessoal desenvolvi uma paixão pelo desenvolvimento full stack:
             gosto de construir desde a base de dados até à interface, garantindo que cada camada comunica de forma eficiente e segura.
+            Mas o meu interesse por tecnologia não se limita a escrever código — gosto de perceber como redes,
+            servidores e sistemas de segurança sustentam tudo o resto.
           </p>
           <p class="reveal reveal-delay-4">
-            O meu próximo passo é ingressar numa <strong>Licenciatura em Engenharia Informática</strong> em regime pós-laboral,
-            consolidando a teoria que já aplico na prática. Procuro ambientes onde possa crescer rapidamente e contribuir desde o primeiro dia.
+            Estou atualmente a prosseguir estudos em <strong>Engenharia de Redes e Segurança Informática</strong>
+            (nível 6, em regime pós-laboral), consolidando a teoria que já aplico na prática. Procuro ambientes
+            onde possa alargar esse conhecimento — de infraestrutura a automação e inteligência artificial — e
+            contribuir desde o primeiro dia.
           </p>
         </div>
         <div class="sobre-aside">
-          <div class="info-row glow-card reveal reveal-delay-1">
+          <div class="info-row reveal reveal-delay-1">
             <div class="info-body">
               <div class="info-key">Formação</div>
-              <div class="info-val">CTeSP Redes &amp; Sistemas Informáticos<br/><small>→ Licenciatura Eng. Redes e Sistemas Informáticos (a iniciar)</small></div>
+              <div class="info-val">CTeSP Redes &amp; Sistemas Informáticos — concluído<br/><small>→ Eng. Redes e Segurança Informática, nível 6 — em curso</small></div>
             </div>
           </div>
-          <div class="info-row glow-card reveal reveal-delay-2">
+          <div class="info-row reveal reveal-delay-2">
             <div class="info-body">
               <div class="info-key">Localização</div>
-              <div class="info-val">Portugal <small>— disponível para remoto</small></div>
+              <div class="info-val">Portugal</div>
             </div>
           </div>
-          <div class="info-row glow-card reveal reveal-delay-3">
+          <div class="info-row reveal reveal-delay-3">
             <div class="info-body">
               <div class="info-key">Situação</div>
-              <div class="info-val">Full Stack Developer  <small>— .NET e SQL Server</small></div>
+              <div class="info-val">Full Stack Developer <small>— .NET e SQL Server</small></div>
             </div>
           </div>
-          <div class="info-row glow-card reveal reveal-delay-4">
+          <div class="info-row reveal reveal-delay-4">
             <div class="info-body">
-              <div class="info-key">Objetivo</div>
-              <div class="info-val">Crescer como dev .NET full stack, contribuir em produtos reais</div>
+              <div class="info-key">Interesses</div>
+              <div class="info-val">Redes, infraestrutura, cibersegurança e automação, a par do desenvolvimento</div>
             </div>
           </div>
         </div>
@@ -156,119 +171,111 @@
     </div>
   </section>
 
-  <!-- ─── SKILLS ────────────────────────────────────────────────────── -->
-  <section id="skills" class="section">
+  <!-- ─── ÁREAS DE INTERESSE E COMPETÊNCIAS ───────────────────────────── -->
+  <section id="areas" class="section">
     <div class="container">
-      <p class="label reveal">Stack técnico</p>
-      <h2 class="section-title reveal reveal-delay-1">O que <em>sei fazer</em></h2>
+      <p class="label reveal">Áreas de interesse e competências</p>
+      <h2 class="section-title reveal reveal-delay-1">Onde atuo <em>e o que exploro</em></h2>
+      <p class="areas-intro reveal reveal-delay-2">
+        O meu dia a dia é desenvolvimento de software, mas a curiosidade técnica vai mais além.
+        Esta é a fronteira entre o que já pratico e o que estou a estudar ou a explorar.
+      </p>
 
-      <div class="skills-grid">
+      <ul class="areas-list">
 
-        <div class="skill-category glow-card reveal reveal-delay-1">
-          <div class="skill-cat-header">
-            <span class="skill-cat-name">Backend</span>
+        <li class="area-row reveal reveal-delay-1">
+          <div class="area-head">
+            <span class="area-index">01</span>
+            <h3 class="area-name">Software Development</h3>
+            <span class="area-status status-prática">Experiência prática</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">C#</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="82"></div></div>
-            <span class="skill-pct" data-pct="82">0%</span>
+          <p class="area-desc">Base do meu trabalho diário: aplicações web do backend à interface, com bases de dados relacionais por trás.</p>
+          <div class="area-tags">
+            <span class="tag accent">C#</span>
+            <span class="tag accent">.NET</span>
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">Blazor</span>
+            <span class="tag">Entity Framework Core</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">REST APIs</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">.NET / ASP.NET Core</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="78"></div></div>
-            <span class="skill-pct" data-pct="78">0%</span>
-          </div>
-          <div class="skill-item">
-            <span class="skill-name">Entity Framework</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="70"></div></div>
-            <span class="skill-pct" data-pct="70">0%</span>
-          </div>
-          <div class="skill-item">
-            <span class="skill-name">REST APIs</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="72"></div></div>
-            <span class="skill-pct" data-pct="72">0%</span>
-          </div>
-        </div>
+        </li>
 
-        <div class="skill-category glow-card reveal reveal-delay-2">
-          <div class="skill-cat-header">
-            <span class="skill-cat-name">Frontend</span>
+        <li class="area-row reveal reveal-delay-2">
+          <div class="area-head">
+            <span class="area-index">02</span>
+            <h3 class="area-name">Artificial Intelligence</h3>
+            <span class="area-status status-aprender">Em aprendizagem</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">Blazor</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="80"></div></div>
-            <span class="skill-pct" data-pct="80">0%</span>
+          <p class="area-desc">A explorar IA generativa e integração de APIs de IA, incluindo ferramentas de desenvolvimento assistido por IA no meu próprio fluxo de trabalho.</p>
+          <div class="area-tags">
+            <span class="tag">IA generativa</span>
+            <span class="tag">Integração de APIs de IA</span>
+            <span class="tag">Dev assistido por IA</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">HTML / CSS</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="75"></div></div>
-            <span class="skill-pct" data-pct="75">0%</span>
-          </div>
-          <div class="skill-item">
-            <span class="skill-name">JavaScript</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="62"></div></div>
-            <span class="skill-pct" data-pct="62">0%</span>
-          </div>
-          <div class="skill-item">
-            <span class="skill-name">Responsive Design</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="68"></div></div>
-            <span class="skill-pct" data-pct="68">0%</span>
-          </div>
-        </div>
+        </li>
 
-        <div class="skill-category glow-card reveal reveal-delay-3">
-          <div class="skill-cat-header">
-            <span class="skill-cat-name">Bases de Dados</span>
+        <li class="area-row reveal reveal-delay-3">
+          <div class="area-head">
+            <span class="area-index">03</span>
+            <h3 class="area-name">Networking</h3>
+            <span class="area-status status-formacao">Formação</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">SQL Server</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="74"></div></div>
-            <span class="skill-pct" data-pct="74">0%</span>
+          <p class="area-desc">TCP/IP, VLANs, routing, switching, DNS e DHCP — base da minha formação em Redes e Sistemas Informáticos.</p>
+          <div class="area-tags">
+            <span class="tag">TCP/IP</span>
+            <span class="tag">VLANs</span>
+            <span class="tag">Routing &amp; Switching</span>
+            <span class="tag">DNS / DHCP</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">T-SQL / Queries</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="70"></div></div>
-            <span class="skill-pct" data-pct="70">0%</span>
-          </div>
-          <div class="skill-item">
-            <span class="skill-name">SQLite</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="60"></div></div>
-            <span class="skill-pct" data-pct="60">0%</span>
-          </div>
-          <div class="skill-tags">
-            <span class="tag">Migrations</span>
-            <span class="tag">CRUD</span>
-            <span class="tag accent">EF Core</span>
-          </div>
-        </div>
+        </li>
 
-        <div class="skill-category glow-card reveal reveal-delay-4">
-          <div class="skill-cat-header">
-            <span class="skill-cat-name">Ferramentas &amp; DevOps</span>
+        <li class="area-row reveal reveal-delay-4">
+          <div class="area-head">
+            <span class="area-index">04</span>
+            <h3 class="area-name">IT Infrastructure</h3>
+            <span class="area-status status-formacao">Formação</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">Git / GitHub</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="76"></div></div>
-            <span class="skill-pct" data-pct="76">0%</span>
+          <p class="area-desc">Administração de sistemas Windows Server e fundamentos de virtualização e monitorização.</p>
+          <div class="area-tags">
+            <span class="tag">Windows Server</span>
+            <span class="tag">Virtualização</span>
+            <span class="tag">Monitorização</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">Visual Studio</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="82"></div></div>
-            <span class="skill-pct" data-pct="82">0%</span>
+        </li>
+
+        <li class="area-row reveal reveal-delay-1">
+          <div class="area-head">
+            <span class="area-index">05</span>
+            <h3 class="area-name">Cybersecurity</h3>
+            <span class="area-status status-aprender">Em aprendizagem</span>
           </div>
-          <div class="skill-item">
-            <span class="skill-name">VS Code</span>
-            <div class="skill-bar-wrap"><div class="skill-bar" data-w="72"></div></div>
-            <span class="skill-pct" data-pct="72">0%</span>
+          <p class="area-desc">Boas práticas já aplicadas em projetos próprios — hashing de passwords, JWT, mensagens de erro que evitam enumeration attacks — e aprofundadas na licenciatura em curso.</p>
+          <div class="area-tags">
+            <span class="tag">Autenticação</span>
+            <span class="tag">JWT</span>
+            <span class="tag">BCrypt</span>
+            <span class="tag">Boas práticas de segurança</span>
           </div>
-          <div class="skill-tags">
-            <span class="tag">Azure</span>
+        </li>
+
+        <li class="area-row reveal reveal-delay-2">
+          <div class="area-head">
+            <span class="area-index">06</span>
+            <h3 class="area-name">DevOps &amp; Automation</h3>
+            <span class="area-status status-prática">Experiência prática</span>
+          </div>
+          <p class="area-desc">Controlo de versões, integração contínua e automação de deploys nos meus próprios projetos.</p>
+          <div class="area-tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">CI/CD</span>
             <span class="tag">Docker (básico)</span>
-            <span class="tag accent">CI/CD</span>
+            <span class="tag">Azure</span>
           </div>
-        </div>
+        </li>
 
-      </div>
+      </ul>
     </div>
   </section>
 
@@ -285,91 +292,84 @@
         </a>
       </div>
 
-      <div class="projects-grid">
+      <!-- Para acrescentar um projeto: duplicar um <article class="project-row">,
+           atualizar project-number, nome, descrição, tags e links. -->
+      <div class="projects-list">
 
-        <div class="project-card glow-card reveal reveal-delay-1">
+        <article class="project-row reveal reveal-delay-1">
           <div class="project-number">01</div>
-          <h3 class="project-name">Mini CRM</h3>
-          <p class="project-desc">CRM construído de raiz em C# / .NET ao longo de 17 fases incrementais: de aplicação de consola a interface web, passando por persistência, relatórios e deteção de clientes inativos ou em risco de abandono.</p>
-          <div class="project-tags">
-            <span class="tag accent">C#</span>
-            <span class="tag accent">.NET 10</span>
-            <span class="tag">Consola</span>
-            <span class="tag">Em desenvolvimento</span>
+          <div class="project-body">
+            <h3 class="project-name">Mini CRM</h3>
+            <p class="project-desc">CRM a construir de raiz em C# / .NET, em público e por fases: parte de uma aplicação de consola e evolui, fase a fase, até uma interface web com base de dados — sem avançar para a tecnologia seguinte antes de a anterior funcionar de ponta a ponta. Atualmente na Fase 0 (estrutura do repositório e consola a arrancar); o objetivo final é gerir clientes e detetar os que estão em risco de abandono.</p>
+            <div class="project-tags">
+              <span class="tag accent">C#</span>
+              <span class="tag accent">.NET 10</span>
+              <span class="tag">Consola</span>
+              <span class="tag">Em desenvolvimento</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/gustavomendo/mini-crm" target="_blank" rel="noopener" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
           </div>
-          <div class="project-links">
-            <a href="https://github.com/gustavomendo/mini-crm" target="_blank" rel="noopener" class="project-link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-          </div>
-        </div>
+        </article>
 
-        <div class="project-card glow-card reveal reveal-delay-2">
+        <article class="project-row reveal reveal-delay-2">
           <div class="project-number">02</div>
-          <h3 class="project-name">Portfolio Pessoal</h3>
-          <p class="project-desc">Este mesmo website — construído com HTML, CSS e JavaScript puros. Design minimalista, tema claro/escuro automático e revelação de conteúdo com Intersection Observer.</p>
-          <div class="project-tags">
-            <span class="tag accent">HTML5</span>
-            <span class="tag accent">CSS3</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Responsive</span>
+          <div class="project-body">
+            <h3 class="project-name">SistemaLogin</h3>
+            <p class="project-desc">API REST de autenticação em ASP.NET Core 8: registo, login com JWT válido por 1 hora e endpoint de perfil protegido. Passwords com hash BCrypt e salt automático, mensagens de erro genéricas para evitar enumeração de contas.</p>
+            <div class="project-tags">
+              <span class="tag accent">C#</span>
+              <span class="tag accent">ASP.NET Core 8</span>
+              <span class="tag">JWT</span>
+              <span class="tag">EF Core</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Swagger</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/gustavomendo/SistemaLogin" target="_blank" rel="noopener" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
           </div>
-          <div class="project-links">
-            <a href="https://github.com/gustavomendo/Portfolio" target="_blank" rel="noopener" class="project-link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-            <a href="#hero" class="project-link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Demo
-            </a>
-          </div>
-        </div>
+        </article>
 
-        <div class="project-card glow-card reveal reveal-delay-3">
+        <article class="project-row reveal reveal-delay-3">
           <div class="project-number">03</div>
-          <h3 class="project-name">SistemaLogin</h3>
-          <p class="project-desc">API REST de autenticação em ASP.NET Core 8: registo, login com JWT válido por 1 hora e endpoint de perfil protegido. Passwords com hash BCrypt e salt automático, mensagens de erro genéricas para evitar enumeração de contas.</p>
-          <div class="project-tags">
-            <span class="tag accent">C#</span>
-            <span class="tag accent">ASP.NET Core 8</span>
-            <span class="tag">JWT</span>
-            <span class="tag">EF Core</span>
-            <span class="tag">SQLite</span>
-            <span class="tag">Swagger</span>
+          <div class="project-body">
+            <h3 class="project-name">Portfolio Pessoal</h3>
+            <p class="project-desc">Este mesmo website — construído com HTML, CSS e JavaScript puros, sem frameworks nem build. Tema claro/escuro automático e revelação de conteúdo com Intersection Observer.</p>
+            <div class="project-tags">
+              <span class="tag accent">HTML5</span>
+              <span class="tag accent">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/gustavomendo/Portfolio" target="_blank" rel="noopener" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://gustavomendo.github.io/Portfolio/" target="_blank" rel="noopener" class="project-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Site ao vivo
+              </a>
+            </div>
           </div>
-          <div class="project-links">
-            <a href="https://github.com/gustavomendo/SistemaLogin" target="_blank" rel="noopener" class="project-link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-          </div>
-        </div>
-
-        <div class="project-card glow-card reveal reveal-delay-4">
-          <div class="project-number">04</div>
-          <h3 class="project-name">Projeto 4</h3>
-          <p class="project-desc">Espaço reservado para próximo projeto. Adicione nome, descrição, tecnologias utilizadas e links relevantes conforme for construindo.</p>
-          <div class="project-tags">
-            <span class="tag">Em desenvolvimento</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gustavomendo" target="_blank" rel="noopener" class="project-link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-          </div>
-        </div>
+        </article>
 
       </div>
     </div>
   </section>
 
-  <!-- ─── EXPERIÊNCIA ───────────────────────────────────────────────── -->
+  <!-- ─── EXPERIÊNCIA PROFISSIONAL ──────────────────────────────────── -->
   <section id="experiencia" class="section">
     <div class="container">
-      <p class="label reveal">Experiência</p>
+      <p class="label reveal">Experiência profissional</p>
       <h2 class="section-title reveal reveal-delay-1">Onde <em>trabalhei</em></h2>
 
       <div class="timeline">
@@ -383,7 +383,7 @@
           <div class="timeline-tasks reveal reveal-delay-3">
             <p class="timeline-task">Desenvolvimento de aplicações web com Blazor Server e ASP.NET Core</p>
             <p class="timeline-task">Modelação e gestão de bases de dados com SQL Server e Entity Framework Core</p>
-            <p class="timeline-task">Implementação de sistemas CRM internos para gestão de clientes e vendas</p>
+            <p class="timeline-task">Implementação de sistemas internos de gestão</p>
             <p class="timeline-task">Participação ativa em ciclos de desenvolvimento e code review</p>
             <p class="timeline-task">Integração em ambiente de trabalho real com metodologias ágeis</p>
           </div>
@@ -398,17 +398,39 @@
           <div class="timeline-tasks reveal reveal-delay-3">
             <p class="timeline-task">Desenvolvimento de aplicações web com Blazor Server e ASP.NET Core</p>
             <p class="timeline-task">Modelação e gestão de bases de dados com SQL Server e Entity Framework Core</p>
-            <p class="timeline-task">Implementação de sistemas CRM internos para gestão de clientes e vendas</p>
+            <p class="timeline-task">Implementação de sistemas internos de gestão</p>
             <p class="timeline-task">Participação ativa em ciclos de desenvolvimento e code review</p>
             <p class="timeline-task">Integração em ambiente de trabalho real com metodologias ágeis</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FORMAÇÃO ──────────────────────────────────────────────────── -->
+  <section id="formacao" class="section">
+    <div class="container">
+      <p class="label reveal">Formação</p>
+      <h2 class="section-title reveal reveal-delay-1">O que <em>estudei</em></h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date reveal">Em curso</div>
+          <h3 class="timeline-role reveal reveal-delay-1">Engenharia de Redes e Segurança Informática</h3>
+          <p class="timeline-company reveal reveal-delay-2">
+            <span>Licenciatura — nível 6</span> · regime pós-laboral
+          </p>
+          <div class="timeline-tasks reveal reveal-delay-3">
+            <p class="timeline-task">A consolidar, em contexto académico, a teoria de redes e segurança que já aplico na prática</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-date reveal">2023 — 2026</div>
-          <h3 class="timeline-role reveal reveal-delay-1">Formação Académica</h3>
+          <h3 class="timeline-role reveal reveal-delay-1">CTeSP — Redes e Sistemas Informáticos</h3>
           <p class="timeline-company reveal reveal-delay-2">
-            <span>CTeSP — Redes e Sistemas Informáticos</span>
+            <span>Curso Técnico Superior Profissional — nível 5</span> · concluído
           </p>
           <div class="timeline-tasks reveal reveal-delay-3">
             <p class="timeline-task">Programação orientada a objetos em C# e desenvolvimento .NET</p>
@@ -426,66 +448,35 @@
     <div class="container">
       <p class="label reveal">Contacto</p>
       <h2 class="section-title reveal reveal-delay-1">Vamos <em>falar</em></h2>
+      <p class="contact-intro reveal reveal-delay-2">Email, LinkedIn ou GitHub — o que for mais direto para ti.</p>
 
-      <div class="contact-grid">
-        <div class="contact-info">
-          <h3 class="reveal reveal-delay-2">Aberto a novas oportunidades</h3>
-          <p class="reveal reveal-delay-3">
-            Estou disponível para projetos freelance, colaborações técnicas, ou simplesmente para trocar ideias sobre .NET e desenvolvimento web.
-            Respondo sempre.
-          </p>
-          <div class="contact-links">
-            <a href="mailto:gustavomendo22pt@gmail.com" class="contact-link-item glow-card reveal reveal-delay-1">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-              <div class="contact-link-info">
-                <div class="contact-link-label">Email</div>
-                <div class="contact-link-value">gustavomendo22pt@gmail.com</div>
-              </div>
-            </a>
-            <a href="https://www.linkedin.com/in/gustavomendo" target="_blank" rel="noopener" class="contact-link-item glow-card reveal reveal-delay-2">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              <div class="contact-link-info">
-                <div class="contact-link-label">LinkedIn</div>
-                <div class="contact-link-value">www.linkedin.com/in/gustavomendo</div>
-              </div>
-            </a>
-            <a href="https://github.com/gustavomendo" target="_blank" rel="noopener" class="contact-link-item glow-card reveal reveal-delay-3">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              <div class="contact-link-info">
-                <div class="contact-link-label">GitHub</div>
-                <div class="contact-link-value">github.com/gustavomendo</div>
-              </div>
-            </a>
+      <div class="contact-links">
+        <a href="mailto:gustavomendo22pt@gmail.com" class="contact-link-item reveal reveal-delay-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <div class="contact-link-info">
+            <div class="contact-link-label">Email</div>
+            <div class="contact-link-value">gustavomendo22pt@gmail.com</div>
           </div>
-        </div>
-
-        <form class="contact-form glow-card reveal reveal-delay-2" id="contactForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="nome">Nome</label>
-              <input type="text" id="nome" name="nome" placeholder="O teu nome" required />
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="o@teu.email" required />
-            </div>
+        </a>
+        <a href="https://www.linkedin.com/in/gustavomendo" target="_blank" rel="noopener" class="contact-link-item reveal reveal-delay-2">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <div class="contact-link-info">
+            <div class="contact-link-label">LinkedIn</div>
+            <div class="contact-link-value">www.linkedin.com/in/gustavomendo</div>
           </div>
-          <div class="form-group">
-            <label for="assunto">Assunto</label>
-            <input type="text" id="assunto" name="assunto" placeholder="Sobre o quê?" />
+        </a>
+        <a href="https://github.com/gustavomendo" target="_blank" rel="noopener" class="contact-link-item reveal reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <div class="contact-link-info">
+            <div class="contact-link-label">GitHub</div>
+            <div class="contact-link-value">github.com/gustavomendo</div>
           </div>
-          <div class="form-group">
-            <label for="mensagem">Mensagem</label>
-            <textarea id="mensagem" name="mensagem" placeholder="A tua mensagem..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <span>Enviar Mensagem</span><span class="btn-arrow">→</span>
-          </button>
-          <p class="form-note">Responderei em menos de 48 horas</p>
-        </form>
+        </a>
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ─── FOOTER ────────────────────────────────────────────────────── -->
   <footer>

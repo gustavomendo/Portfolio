@@ -1,17 +1,6 @@
 (function () {
   'use strict';
 
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* -- Marquee: stack tecnico em loop ------------------------- */
-  const STACK = ['C#', '.NET 8', 'Blazor', 'ASP.NET Core', 'SQL Server', 'EF Core',
-                 'Azure', 'Git', 'REST APIs', 'T-SQL', 'JavaScript', 'Docker'];
-  const track = document.getElementById('marqueeTrack');
-  if (track) {
-    const half = STACK.map(t => '<span class="marquee-item">' + t + '</span>').join('');
-    track.innerHTML = half + half;
-  }
-
   /* -- Nav: fundo ao scroll + progresso + seccao ativa -------- */
   const nav      = document.getElementById('navbar');
   const progress = document.getElementById('progress');
@@ -51,60 +40,31 @@
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-  /* -- Contadores -------------------------------------------- */
-  function countUp(el) {
-    const target = parseInt(el.dataset.count, 10);
-    const suffix = el.dataset.suffix || '';
-    if (reduced) { el.textContent = target + suffix; return; }
-    const dur = 1200;
-    let start = null;
-    function step(ts) {
-      if (start === null) start = ts;
-      const p = Math.min((ts - start) / dur, 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased) + (p === 1 ? suffix : '');
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  /* -- Barras de skill --------------------------------------- */
-  function fillSkills(scope) {
-    scope.querySelectorAll('.skill-bar').forEach(bar => { bar.style.width = bar.dataset.w + '%'; });
-    scope.querySelectorAll('.skill-pct').forEach(pct => {
-      const target = parseInt(pct.dataset.pct, 10);
-      if (reduced) { pct.textContent = target + '%'; return; }
-      let start = null;
-      function step(ts) {
-        if (start === null) start = ts;
-        const p = Math.min((ts - start) / 1100, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        pct.textContent = Math.round(target * eased) + '%';
-        if (p < 1) requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-    });
-  }
-
   /* -- Reveal ao scroll -------------------------------------- */
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => {
       if (!e.isIntersecting) return;
       e.target.classList.add('visible');
       io.unobserve(e.target);
-      e.target.querySelectorAll('[data-count]').forEach(countUp);
-      if (e.target.querySelector('.skill-bar')) fillSkills(e.target);
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  /* -- Formulario -------------------------------------------- */
-  const form  = document.getElementById('contactForm');
-  const toast = document.getElementById('toast');
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    toast.classList.add('show');
-    setTimeout(() => toast.classList.remove('show'), 3200);
-    form.reset();
-  });
+  /* Rede de seguranca: um salto instantaneo (scrollTo, tecla End,
+     link de ancora sem scroll suave) pode nao gerar nenhum frame
+     intermedio para o IntersectionObserver detetar. O listener de
+     scroll acima ja corre com rAF a cada evento de scroll — aqui
+     aproveitamos esse mesmo ritmo para confirmar por geometria. */
+  function revealByGeometry() {
+    const vh = window.innerHeight;
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < vh - 40 && r.bottom > 0) {
+        el.classList.add('visible');
+        io.unobserve(el);
+      }
+    });
+  }
+  window.addEventListener('scroll', () => requestAnimationFrame(revealByGeometry), { passive: true });
+  window.addEventListener('load', revealByGeometry);
 })();

@@ -1,0 +1,2690 @@
+{
+ "url": "index.html",
+ "at": "2026-11-04T17:01:02.913Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.18,
+    0.71,
+    0.13,
+    0.26,
+    1,
+    0.36,
+    0.19
+   ],
+   "motion": {
+    "elements": 56,
+    "css": 2,
+    "transitions": 54,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5638,
+     "screens": 6.3,
+     "words": 718,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 8,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Gustavo Mendo",
+     "words": 2,
+     "chars": 13,
+     "lines": 2,
+     "size": 70.4,
+     "vw": 4.9,
+     "font": "Inter",
+     "weight": 600,
+     "tracking": -0.038,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.34,
+     "top": 318,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Gustavo Mendo",
+     "words": 2,
+     "lines": 2,
+     "size": 70.4,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "Gustavo Mendo",
+      "words": 2,
+      "chars": 13,
+      "lines": 2,
+      "size": 70.4,
+      "vw": 4.9,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.038,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 318,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Engenheiro por vocação",
+      "words": 3,
+      "chars": 22,
+      "lines": 2,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 1078,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "O que sei fazer",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.69,
+      "top": 1786,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "O que construí",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 2702,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Onde trabalhei",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.69,
+      "top": 3703,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vamos falar",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.69,
+      "top": 4879,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0.15,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      24,
+      38,
+      70
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14.4,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": -0.003,
+      "contrast": 18.8
+     },
+     "measureChars": 63,
+     "max": {
+      "size": 70.4,
+      "vw": 4.9,
+      "font": "Inter",
+      "text": "Gustavo"
+     },
+     "monoShare": 0.15,
+     "monoProseShare": 0.15,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "Introdução",
+      "Estado atual",
+      "Stack principal",
+      "Formação",
+      "Anos",
+      "Projetos"
+     ],
+     "microLabels": 24,
+     "microLabelShare": 0.052,
+     "microSamples": [
+      "Introdução",
+      "Estado atual",
+      "Stack principal",
+      "Formação",
+      "Anos",
+      "Projetos"
+     ],
+     "upperShare": 0.07,
+     "centerShare": 0.01,
+     "smallText": 12
+    },
+    "eyebrows": [
+     {
+      "text": "Introdução",
+      "above": "Gustavo Mendo",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 277
+     },
+     {
+      "text": "Sobre mim",
+      "above": "Engenheiro por vocação",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 1041
+     },
+     {
+      "text": "Stack técnico",
+      "above": "O que sei fazer",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 1750
+     },
+     {
+      "text": "Projetos",
+      "above": "O que construí",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 2675
+     },
+     {
+      "text": "Experiência",
+      "above": "Onde trabalhei",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 3666
+     },
+     {
+      "text": "Contacto",
+      "above": "Vamos falar",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 4842
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11,
+      "top": 2825
+     },
+     {
+      "text": "02",
+      "size": 11,
+      "top": 2825
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 3151
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 3151
+     }
+    ],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#fafafa",
+       "top": 900,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.98
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#565c65",
+       "share": 0.68
+      },
+      {
+       "color": "#101215",
+       "share": 0.18
+      },
+      {
+       "color": "#8b929b",
+       "share": 0.12
+      },
+      {
+       "color": "#2f4fd0",
+       "share": 0.01
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#101215"
+     },
+     "lowContrast": [
+      {
+       "text": "Experiência",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "04/05/2026 — Presente",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "02/03/2026 — 31/07/2026",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "2023 — 2026",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "Introdução",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Estado atual",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 10.6,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 2,
+     "radius": 5,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Ver Projetos →",
+      "Contactar"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 14,
+     "hairlineSamples": [
+      "div.marquee 1080px",
+      "section#sobre.section 1440px",
+      "div.skill-cat-header 438px",
+      "div.skill-cat-header 438px",
+      "div.skill-cat-header 438px"
+     ],
+     "outlinedBoxes": 15,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 15,
+     "boxRadius": 8,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 236
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1883
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 2798
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 6,
+     "fixed": true,
+     "height": 79,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "inter",
+     "jetbrains mono"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 5638,
+    "margins": {
+     "left": 220,
+     "right": 247
+    },
+    "sections": [
+     {
+      "sel": "section#hero",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 87,
+      "media": 0,
+      "middle": 55,
+      "heading": {
+       "text": "Gustavo",
+       "size": 70,
+       "tag": "h1"
+      },
+      "left": 180,
+      "right": 194,
+      "textLeft": 180,
+      "textRight": 194,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#sobre.section",
+      "tag": "section",
+      "top": 900,
+      "height": 730,
+      "words": 152,
+      "media": 0,
+      "middle": 103,
+      "heading": {
+       "text": "Engenheiro por",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 220,
+      "right": 267,
+      "textLeft": 220,
+      "textRight": 267,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.section",
+      "tag": "section",
+      "top": 1630,
+      "height": 915,
+      "words": 65,
+      "media": 0,
+      "middle": 193,
+      "heading": {
+       "text": "O que",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 220,
+      "right": 247,
+      "textLeft": 220,
+      "textRight": 247,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#projetos.section",
+      "tag": "section",
+      "top": 2544,
+      "height": 1001,
+      "words": 170,
+      "media": 0,
+      "middle": 74,
+      "heading": {
+       "text": "O que",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 220,
+      "right": 260,
+      "textLeft": 220,
+      "textRight": 260,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experiencia.section",
+      "tag": "section",
+      "top": 3545,
+      "height": 1176,
+      "words": 173,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Onde",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 220,
+      "right": 635,
+      "textLeft": 220,
+      "textRight": 635,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contacto.section",
+      "tag": "section",
+      "top": 4721,
+      "height": 838,
+      "words": 48,
+      "media": 0,
+      "middle": 121,
+      "heading": {
+       "text": "Vamos",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 220,
+      "right": 249,
+      "textLeft": 220,
+      "textRight": 369,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 2396,
+      "height": 304
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Gustavo Mendo",
+      "size": 70,
+      "top": 318,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 220,
+      "n": 13
+     },
+     {
+      "x": 266,
+      "n": 11
+     },
+     {
+      "x": 247,
+      "n": 7
+     },
+     {
+      "x": 755,
+      "n": 4
+     },
+     {
+      "x": 325,
+      "n": 3
+     },
+     {
+      "x": 351,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 39,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.14,
+    "voidBox": {
+     "x": 1020,
+     "y": 120,
+     "w": 420,
+     "h": 420
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.15,
+    0.75,
+    0.26,
+    0.18,
+    0.33,
+    1,
+    0.22,
+    0.17
+   ],
+   "motion": {
+    "elements": 52,
+    "css": 1,
+    "transitions": 51,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 7452,
+     "screens": 7.3,
+     "words": 712,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 8,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Gustavo Mendo",
+     "words": 2,
+     "chars": 13,
+     "lines": 2,
+     "size": 49.2,
+     "vw": 6.4,
+     "font": "Inter",
+     "weight": 600,
+     "tracking": -0.038,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 153,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Gustavo Mendo",
+     "words": 2,
+     "lines": 2,
+     "size": 49.2,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "Gustavo Mendo",
+      "words": 2,
+      "chars": 13,
+      "lines": 2,
+      "size": 49.2,
+      "vw": 6.4,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.038,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 153,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Engenheiro por vocação",
+      "words": 3,
+      "chars": 22,
+      "lines": 2,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 1268,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "O que sei fazer",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2289,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "O que construí",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 3695,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Onde trabalhei",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 5208,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vamos falar",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 6308,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0.15,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      24,
+      28,
+      49
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14.4,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": -0.003,
+      "contrast": 18.8
+     },
+     "measureChars": 95,
+     "max": {
+      "size": 49.2,
+      "vw": 6.4,
+      "font": "Inter",
+      "text": "Gustavo"
+     },
+     "monoShare": 0.15,
+     "monoProseShare": 0.15,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "Introdução",
+      "Estado atual",
+      "Stack principal",
+      "Formação",
+      "Anos",
+      "Projetos"
+     ],
+     "microLabels": 23,
+     "microLabelShare": 0.052,
+     "microSamples": [
+      "Introdução",
+      "Estado atual",
+      "Stack principal",
+      "Formação",
+      "Anos",
+      "Projetos"
+     ],
+     "upperShare": 0.07,
+     "centerShare": 0.03,
+     "smallText": 12
+    },
+    "eyebrows": [
+     {
+      "text": "Introdução",
+      "above": "Gustavo Mendo",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 112
+     },
+     {
+      "text": "Sobre mim",
+      "above": "Engenheiro por vocação",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 1231
+     },
+     {
+      "text": "Stack técnico",
+      "above": "O que sei fazer",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 2253
+     },
+     {
+      "text": "Projetos",
+      "above": "O que construí",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 3658
+     },
+     {
+      "text": "Experiência",
+      "above": "Onde trabalhei",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 5171
+     },
+     {
+      "text": "Contacto",
+      "above": "Vamos falar",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 6271
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11,
+      "top": 3882
+     },
+     {
+      "text": "02",
+      "size": 11,
+      "top": 4184
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 4463
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 4766
+     }
+    ],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#fafafa",
+       "top": 1122,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#e4e6e9",
+       "top": 1728,
+       "hsl": {
+        "h": 216,
+        "s": 0.1,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#565c65",
+       "share": 0.68
+      },
+      {
+       "color": "#101215",
+       "share": 0.18
+      },
+      {
+       "color": "#8b929b",
+       "share": 0.12
+      },
+      {
+       "color": "#2f4fd0",
+       "share": 0.01
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#101215"
+     },
+     "lowContrast": [
+      {
+       "text": "Experiência",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "04/05/2026 — Presente",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "02/03/2026 — 31/07/2026",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "2023 — 2026",
+       "ratio": 3,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#fafafa"
+      },
+      {
+       "text": "Introdução",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Estado atual",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 10.6,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 2,
+     "radius": 5,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Ver Projetos →",
+      "Contactar"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 14,
+     "hairlineSamples": [
+      "div.marquee 720px",
+      "section#sobre.section 768px",
+      "div.skill-cat-header 666px",
+      "div.skill-cat-header 666px",
+      "div.skill-cat-header 666px"
+     ],
+     "outlinedBoxes": 15,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 15,
+     "boxRadius": 8,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 60,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "inter",
+     "jetbrains mono"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 7452,
+    "margins": {
+     "left": 24,
+     "right": 51
+    },
+    "sections": [
+     {
+      "sel": "section#hero",
+      "tag": "section",
+      "top": 0,
+      "height": 1122,
+      "words": 82,
+      "media": 0,
+      "middle": 55,
+      "heading": {
+       "text": "Gustavo",
+       "size": 49,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#sobre.section",
+      "tag": "section",
+      "top": 1122,
+      "height": 1042,
+      "words": 152,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Engenheiro por",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 191,
+      "textLeft": 24,
+      "textRight": 191,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.section",
+      "tag": "section",
+      "top": 2165,
+      "height": 1404,
+      "words": 65,
+      "media": 0,
+      "middle": 421,
+      "heading": {
+       "text": "O que",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 51,
+      "textLeft": 24,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#projetos.section",
+      "tag": "section",
+      "top": 3569,
+      "height": 1514,
+      "words": 171,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "O que",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 66,
+      "textLeft": 24,
+      "textRight": 66,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experiencia.section",
+      "tag": "section",
+      "top": 5082,
+      "height": 1100,
+      "words": 179,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Onde",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 159,
+      "textLeft": 24,
+      "textRight": 159,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contacto.section",
+      "tag": "section",
+      "top": 6182,
+      "height": 1169,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Vamos",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 53,
+      "textLeft": 24,
+      "textRight": 276,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Gustavo Mendo",
+      "size": 49,
+      "top": 153,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 13
+     },
+     {
+      "x": 51,
+      "n": 11
+     },
+     {
+      "x": 70,
+      "n": 11
+     },
+     {
+      "x": 100,
+      "n": 3
+     },
+     {
+      "x": 119,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 39,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.31,
+    0.79,
+    0.63,
+    0.19,
+    0.26,
+    0.37,
+    0.59,
+    1,
+    0.59,
+    0.25
+   ],
+   "motion": {
+    "elements": 51,
+    "css": 1,
+    "transitions": 50,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8348,
+     "screens": 9.9,
+     "words": 712,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 8,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Gustavo Mendo",
+     "words": 2,
+     "chars": 13,
+     "lines": 2,
+     "size": 41.6,
+     "vw": 10.7,
+     "font": "Inter",
+     "weight": 600,
+     "tracking": -0.038,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.88,
+     "top": 153,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Gustavo Mendo",
+     "words": 2,
+     "lines": 2,
+     "size": 41.6,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "Gustavo Mendo",
+      "words": 2,
+      "chars": 13,
+      "lines": 2,
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.038,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 153,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Sobre",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.24,
+      "top": 271,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Skills",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.22,
+      "top": 332,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Projetos",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.29,
+      "top": 393,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Experiência",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.39,
+      "top": 455,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Contacto",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 516,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "20",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.2,
+      "top": 914,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3+",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.2,
+      "top": 914,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "PT",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.2,
+      "top": 914,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Engenheiro por vocação",
+      "words": 3,
+      "chars": 22,
+      "lines": 2,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 1299,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "O que sei fazer",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2524,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "O que construí",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 3910,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Onde trabalhei",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 5698,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vamos falar",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Inter",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 7089,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 14,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0.15,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      24,
+      28,
+      42
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14.4,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": -0.003,
+      "contrast": 18.8
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Inter",
+      "text": "Gustavo"
+     },
+     "monoShare": 0.15,
+     "monoProseShare": 0.15,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "Introdução",
+      "Estado atual",
+      "Stack principal",
+      "Formação",
+      "Anos",
+      "Projetos"
+     ],
+     "microLabels": 23,
+     "microLabelShare": 0.052,
+     "microSamples": [
+      "Introdução",
+      "Estado atual",
+      "Stack principal",
+      "Formação",
+      "Anos",
+      "Projetos"
+     ],
+     "upperShare": 0.07,
+     "centerShare": 0.03,
+     "smallText": 12
+    },
+    "eyebrows": [
+     {
+      "text": "Introdução",
+      "above": "Gustavo Mendo",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 112
+     },
+     {
+      "text": "Sobre mim",
+      "above": "Engenheiro por vocação",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 1263
+     },
+     {
+      "text": "Stack técnico",
+      "above": "O que sei fazer",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 2498
+     },
+     {
+      "text": "Projetos",
+      "above": "O que construí",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 3873
+     },
+     {
+      "text": "Experiência",
+      "above": "Onde trabalhei",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 5661
+     },
+     {
+      "text": "Contacto",
+      "above": "Vamos falar",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11,
+      "top": 7053
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11,
+      "top": 4093
+     },
+     {
+      "text": "02",
+      "size": 11,
+      "top": 4469
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 4812
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 5212
+     }
+    ],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#fafafa",
+       "top": 1154,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#e4e6e9",
+       "top": 1918,
+       "hsl": {
+        "h": 216,
+        "s": 0.1,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#565c65",
+       "share": 0.68
+      },
+      {
+       "color": "#101215",
+       "share": 0.18
+      },
+      {
+       "color": "#8b929b",
+       "share": 0.12
+      },
+      {
+       "color": "#2f4fd0",
+       "share": 0.01
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#101215"
+     },
+     "lowContrast": [
+      {
+       "text": "Introdução",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 11,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Estado atual",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 10.6,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Stack principal",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 10.6,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Formação",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 10.6,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Anos",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 10.1,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Projetos",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 10.1,
+       "fg": "#8b929b",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 2,
+     "radius": 5,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Ver Projetos →",
+      "Contactar"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 14,
+     "hairlineSamples": [
+      "div.marquee 342px",
+      "section#sobre.section 390px",
+      "div.skill-cat-header 296px",
+      "div.skill-cat-header 296px",
+      "div.skill-cat-header 296px"
+     ],
+     "outlinedBoxes": 15,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 15,
+     "boxRadius": 8,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 498
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2608
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 4070
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 60,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "inter",
+     "jetbrains mono"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8348,
+    "margins": {
+     "left": 24,
+     "right": 29
+    },
+    "sections": [
+     {
+      "sel": "section#hero",
+      "tag": "section",
+      "top": 0,
+      "height": 1154,
+      "words": 77,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Gustavo",
+       "size": 42,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 38,
+      "textLeft": 24,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#sobre.section",
+      "tag": "section",
+      "top": 1154,
+      "height": 1246,
+      "words": 152,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Engenheiro por",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 29,
+      "textLeft": 24,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.section",
+      "tag": "section",
+      "top": 2399,
+      "height": 1384,
+      "words": 63,
+      "media": 0,
+      "middle": 51,
+      "heading": {
+       "text": "O que",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 47,
+      "textLeft": 24,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#projetos.section",
+      "tag": "section",
+      "top": 3784,
+      "height": 1788,
+      "words": 171,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "O que",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 48,
+      "textLeft": 24,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experiencia.section",
+      "tag": "section",
+      "top": 5572,
+      "height": 1391,
+      "words": 179,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Onde",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 25,
+      "textLeft": 24,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contacto.section",
+      "tag": "section",
+      "top": 6963,
+      "height": 1261,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Vamos",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 35,
+      "textLeft": 24,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 8225,
+      "height": 123,
+      "words": 15,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 26,
+      "right": 26,
+      "textLeft": 26,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Gustavo Mendo",
+      "size": 42,
+      "top": 153,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 13
+     },
+     {
+      "x": 47,
+      "n": 11
+     },
+     {
+      "x": 70,
+      "n": 11
+     },
+     {
+      "x": 100,
+      "n": 3
+     },
+     {
+      "x": 119,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 39,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "6 eyebrow/kicker label(s) above headings: \"Introdução\" above \"Gustavo Mendo\"; \"Sobre mim\" above \"Engenheiro por vocação\"; \"Stack técnico\" above \"O que sei fazer\"; \"Projetos\" above \"O que construí\"; \"Experiência\" above \"Onde trabalhei\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "mono",
+   "width": 1440,
+   "message": "Monospace type outside code: JetBrains Mono — e.g. \"Introdução\", \"Estado atual\", \"Stack principal\", \"Formação\"",
+   "fix": "Set it in the text face. Monospace is for literal code inside <pre>/<code> only.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01\", \"02\", \"03\", \"04\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "24 tiny uppercase letter-spaced labels (e.g. \"Introdução\", \"Estado atual\", \"Stack principal\", \"Formação\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "14 thin rule(s)/divider line(s): div.marquee 1080px | section#sobre.section 1440px | div.skill-cat-header 438px | div.skill-cat-header 438px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "15 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "icon-cards",
+   "width": 1440,
+   "message": "1 row(s) of identical cards each topped with a small icon (4 cards).",
+   "fix": "Replace with one composed section from the direction: a narrative split, a list set in large type, or real imagery per item.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"Experiência\" 3:1 needs 4.5:1; \"04/05/2026 — Presente\" 3:1 needs 4.5:1; \"02/03/2026 — 31/07/2026\" 3:1 needs 4.5:1; \"2023 — 2026\" 3:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "13 different font sizes (10, 11, 12, 13, 14, 15, 16, 17, 18, 22, 24, 38, 70).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14.4px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "12 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 220px on the left, 247px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 1440,
+   "message": "A section keeps its content on one side and leaves 635px of the width empty: \"Onde\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  },
+  {
+   "level": "WARN",
+   "id": "name-only-title",
+   "width": 1440,
+   "message": "The h1 is a bare name (\"Gustavo Mendo\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"Gustavo\" (screen 1, 100% hidden); \"Mendo\" (screen 1, 100% hidden); \"Engenheiro por vocação\" (screen 2, 100% hidden); \"Onde trabalhei\" (screen 5, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "empty-screens",
+   "width": 1440,
+   "message": "3 of 7 desktop screens are almost empty ground (under 20% of the screen holds text, a picture or a colour field): screens 1, 3, 7.",
+   "fix": "An empty screen is a rest only once per page. Elsewhere it means the section is underbuilt: set its content larger, give it the full information, put it on a colour field, or cut it."
+  },
+  {
+   "level": "WARN",
+   "id": "measure",
+   "width": 768,
+   "message": "Longest paragraph runs about 95 characters per line.",
+   "fix": "Cap paragraphs at 45–75 characters (max-width: 60ch)."
+  },
+  {
+   "level": "WARN",
+   "id": "empty-middle",
+   "width": 768,
+   "message": "1 section(s) have content at both edges and 421px of nothing between: \"O que\"",
+   "fix": "Bring the two parts together on the grid, or put the picture or figure of the section in the middle. An empty middle third reads as a hole, the same as an empty half."
+  },
+  {
+   "level": "FAIL",
+   "id": "reduced-hidden",
+   "width": 1440,
+   "message": "With reduced motion requested, 6 text block(s) on the first screen stay invisible: \"Mensagem enviada\", \"Sobre\", \"Skills\", \"Projetos\"",
+   "fix": "Put every hidden starting state inside @media (prefers-reduced-motion: no-preference); the reduced page is the finished page (references/motion.md §8)."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\desktop-page-01.jpg",
+    "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\tablet-page-01.jpg",
+    "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\mobile-page-01.jpg",
+    "C:\\DEV\\SitePortfolio\\.taste-skill\\before\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
