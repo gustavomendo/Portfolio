@@ -46,31 +46,7 @@
   --shadow-lift:  0 2px 4px rgba(20, 22, 28, .05), 0 16px 32px -18px rgba(20, 22, 28, .22);
 }
 
-/* --- TEMA ESCURO ---------------------------------------------
-   Aplicado quando o utilizador escolhe explicitamente (data-theme="dark")
-   ou, na ausencia de escolha guardada, pela preferencia do sistema.
-   ------------------------------------------------------------- */
-:root[data-theme="dark"] {
-  --bg:            #0c0d10;
-  --bg-alt:        #0f1013;
-  --surface:       #111318;
-  --surface-2:     #16181d;
-  --border:        #23262c;
-  --border-strong: #363a42;
-
-  --text:       #ecedf0;
-  --text-muted: #9aa1ab;
-  --text-dim:   #6b727c;
-
-  --accent:      #8ba6ff;
-  --accent-soft: rgba(139, 166, 255, .1);
-
-  --ok:     #3ec98a;
-  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 32px -20px rgba(0, 0, 0, .6);
-}
-
 @media (prefers-color-scheme: dark) {
-<<<<<<< HEAD
   :root {
     --bg:            #0f1115;
     --bg-alt:        #14161b;
@@ -78,15 +54,6 @@
     --surface-2:     #1f222a;
     --border:        #2a2e37;
     --border-strong: #3a3f4a;
-=======
-  :root:not([data-theme="light"]) {
-    --bg:            #0c0d10;
-    --bg-alt:        #0f1013;
-    --surface:       #111318;
-    --surface-2:     #16181d;
-    --border:        #23262c;
-    --border-strong: #363a42;
->>>>>>> d46f270c8c5fd76571495c4135cc75c844a14f08
 
     --text:       #eef0f4;
     --text-muted: #a2a8b6;
@@ -264,38 +231,6 @@ nav.scrolled {
 .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .nav-toggle.open span:nth-child(2) { opacity: 0; }
 .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-/* --- ACOES DA NAV / TEMA ------------------------------------- */
-.nav-actions { display: flex; align-items: center; gap: 6px; }
-
-.theme-toggle {
-  position: relative;
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 34px; height: 34px;
-  background: none;
-  border: 1px solid transparent;
-  border-radius: var(--radius-sm);
-  color: var(--text-muted);
-  cursor: pointer;
-  transition: color .2s, background .2s, border-color .2s;
-}
-.theme-toggle:hover { color: var(--text); background: var(--surface-2); border-color: var(--border); }
-.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.theme-toggle svg {
-  position: absolute;
-  width: 17px; height: 17px;
-  transition: opacity .25s var(--ease), transform .35s var(--ease);
-}
-/* claro activo -> mostra a lua (accao: passar a escuro) */
-.theme-toggle .icon-moon { opacity: 1; transform: rotate(0) scale(1); }
-.theme-toggle .icon-sun  { opacity: 0; transform: rotate(-90deg) scale(.6); }
-/* escuro activo -> mostra o sol (accao: passar a claro) */
-:root[data-theme="dark"] .theme-toggle .icon-moon { opacity: 0; transform: rotate(90deg) scale(.6); }
-:root[data-theme="dark"] .theme-toggle .icon-sun  { opacity: 1; transform: rotate(0) scale(1); }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .theme-toggle .icon-moon { opacity: 0; transform: rotate(90deg) scale(.6); }
-  :root:not([data-theme="light"]) .theme-toggle .icon-sun  { opacity: 1; transform: rotate(0) scale(1); }
-}
 
 /* --- BOTOES -------------------------------------------------- */
 .btn {
@@ -710,6 +645,62 @@ nav.scrolled {
   background: var(--border-strong);
 }
 
+/* -- experiencia em destaque (Megastock): resumo + stack + projetos -- */
+.exp-summary { margin-top: 14px; max-width: 64ch; color: var(--text-muted); font-size: .94rem; line-height: 1.65; }
+
+.exp-highlight {
+  margin-top: 26px;
+  padding: 24px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+#formacao .exp-highlight,
+#experiencia .exp-highlight { background: var(--surface); }
+
+.exp-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+
+.exp-projects-label {
+  margin-top: 22px;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: .66rem;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.exp-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+.exp-project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  transition: border-color .2s, box-shadow .2s;
+}
+.exp-project-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow); }
+.exp-project-head { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.exp-project-name { font-size: .96rem; font-weight: 700; letter-spacing: -.01em; }
+.exp-badge {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: .62rem;
+  font-weight: 500;
+  letter-spacing: .04em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.exp-badge-equipa    { color: var(--brand); background: var(--accent-soft); }
+.exp-badge-autonomo  { color: var(--ok); background: rgba(26, 143, 92, .1); }
+.exp-project-desc { margin-top: 8px; font-size: .84rem; color: var(--text-muted); line-height: 1.55; }
+
+.exp-projects-note { margin-top: 16px; font-size: .78rem; font-style: italic; color: var(--text-dim); }
+
 /* --- CONTACTO ------------------------------------------------ */
 #contacto { border-top: 1px solid var(--border); }
 
@@ -799,6 +790,8 @@ footer {
   .projects-header { flex-direction: column; align-items: flex-start; }
   .project-row { grid-template-columns: 1fr; gap: 10px; }
   .area-status { margin-left: 0; }
+  .exp-highlight { padding: 20px; }
+  .exp-projects-grid { grid-template-columns: 1fr; }
   nav { padding: 16px 24px; }
   nav.scrolled { padding: 12px 24px; }
   .container { padding: 0 24px; }
